@@ -1,35 +1,47 @@
 {
-  "generatedAt": "2026-12-05T15:18:02.037Z",
-  "repos": 8,
+  "generatedAt": "2026-12-06T15:21:18.338Z",
+  "repos": 9,
   "followers": 6,
   "stars": 1,
   "languages": [
     {
       "name": "JavaScript",
-      "pct": 36.4
+      "pct": 40.9
     },
     {
       "name": "Python",
-      "pct": 30.3
+      "pct": 26
     },
     {
       "name": "C#",
-      "pct": 27
+      "pct": 23.2
     },
     {
       "name": "HTML",
-      "pct": 5.1
+      "pct": 4.5
     },
     {
       "name": "CSS",
-      "pct": 0.9
+      "pct": 2.2
     },
     {
-      "name": "TypeScript",
-      "pct": 0.2
+      "name": "PLpgSQL",
+      "pct": 1.8
+    },
+    {
+      "name": "C++",
+      "pct": 1
+    },
+    {
+      "name": "C",
+      "pct": 0.3
     },
     {
       "name": "Batchfile",
+      "pct": 0.1
+    },
+    {
+      "name": "TypeScript",
       "pct": 0.1
     },
     {
@@ -39,9 +51,9 @@
   ],
   "contrib": {
     "year": 2026,
-    "commits": 53,
+    "commits": 57,
     "prs": 0,
-    "total": 55
+    "total": 60
   },
   "repoMeta": {
     "APPWEB---IEL": {
@@ -58,7 +70,7 @@
     },
     "EvertonSantosBR": {
       "stars": 0,
-      "pushedAt": "2026-12-04T14:27:45Z"
+      "pushedAt": "2026-12-05T15:18:13Z"
     },
     "GreenChain": {
       "stars": 0,
@@ -67,6 +79,10 @@
     "LIBRAS-Bridge": {
       "stars": 0,
       "pushedAt": "2026-06-04T16:04:57Z"
+    },
+    "sentinelas-da-serra": {
+      "stars": 0,
+      "pushedAt": "2026-12-05T19:56:32Z"
     },
     "StoreManagement": {
       "stars": 0,
