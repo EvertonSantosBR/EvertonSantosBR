@@ -24,7 +24,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/pt/m/character.svg"/><img src="./assets/pt/character.svg" width="100%" alt="Um personagem, três modos."/></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/pt/m/dialog.svg"/><img src="./assets/pt/dialog.svg" width="100%" alt="Sobre mim: Sou desenvolvedor back-end em Salvador/BA e, desde junho de 2026, desenvolvedor na QCA — Queiroz Cavalcanti Advocacia. Comecei em 2021 pelo front-end, passei pelo React e hoje trabalho principalmente com Node.js/Express e C#/.NET sobre bancos relacionais. Gosto de sistemas com regra de negócio de verdade — cálculo de folha, controle de acesso, auditoria — e de deixar tudo coberto por testes. Formado em Desenvolvimento Web e cursando Sistemas de Informação na UNIFACS."/></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/pt/m/dialog.svg"/><img src="./assets/pt/dialog.svg" width="100%" alt="Sobre mim: Sou desenvolvedor back-end em Salvador/BA e, desde julho de 2026, estagiário de desenvolvimento na QCA — Queiroz Cavalcanti Advocacia. Comecei em 2021 pelo front-end, passei pelo React e hoje trabalho principalmente com Node.js/Express e C#/.NET sobre bancos relacionais. Gosto de sistemas com regra de negócio de verdade — cálculo de folha, controle de acesso, auditoria — e de deixar tudo coberto por testes. Formado em Desenvolvimento Web e cursando Sistemas de Informação na UNIFACS."/></picture>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/pt/m/skills.svg"/><img src="./assets/pt/skills.svg" width="100%" alt="Habilidades de classe"/></picture>
 
