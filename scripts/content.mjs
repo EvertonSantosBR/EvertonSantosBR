@@ -26,8 +26,8 @@ export const SECTIONS = [
 export const MODES = [
   {
     sprite: "modo-dev",
-    pt: { tab: "Dev", title: "Modo desenvolvedor", text: "Desenvolvedor na QCA desde junho de 2026. Node.js, Express e C#/.NET no dia a dia; React e Next.js quando o projeto precisa de interface." },
-    en: { tab: "Dev", title: "Developer mode", text: "Developer at QCA since June 2026. Node.js, Express and C#/.NET day to day; React and Next.js when the project needs an interface." },
+    pt: { tab: "Dev", title: "Modo desenvolvedor", text: "Estagiário de desenvolvimento na QCA desde julho de 2026. Node.js, Express e SQL no dia a dia; React e Next.js quando o projeto precisa de interface." },
+    en: { tab: "Dev", title: "Developer mode", text: "Software development intern at QCA since July 2026. Node.js, Express and SQL day to day; React and Next.js when the project needs an interface." },
   },
   {
     sprite: "modo-backend",
@@ -42,19 +42,19 @@ export const MODES = [
 ];
 
 export const SHEET = {
-  pt: [["Atual", "Dev na QCA"], ["Base", "Salvador, BA"], ["Início", "2021"], ["Guilda", "UNIFACS"]],
-  en: [["Current", "Dev at QCA"], ["Base", "Salvador, Brazil"], ["Started", "2021"], ["Guild", "UNIFACS"]],
+  pt: [["Atual", "Estágio na QCA"], ["Base", "Salvador, BA"], ["Início", "2021"], ["Guilda", "UNIFACS"]],
+  en: [["Current", "Intern at QCA"], ["Base", "Salvador, Brazil"], ["Started", "2021"], ["Guild", "UNIFACS"]],
 };
 
 // Caixa de diálogo "sobre mim"
 export const ABOUT = {
   pt: [
-    "Sou desenvolvedor **back-end** em Salvador/BA e, desde junho de 2026, desenvolvedor na **QCA — Queiroz Cavalcanti Advocacia**. Comecei em 2021 pelo front-end, passei pelo React e hoje trabalho principalmente com **Node.js/Express** e **C#/.NET** sobre bancos relacionais.",
+    "Sou desenvolvedor **back-end** em Salvador/BA e, desde julho de 2026, estagiário de desenvolvimento na **QCA — Queiroz Cavalcanti Advocacia**. Comecei em 2021 pelo front-end, passei pelo React e hoje trabalho principalmente com **Node.js/Express** e **C#/.NET** sobre bancos relacionais.",
     "Gosto de sistemas com regra de negócio de verdade — cálculo de folha, controle de acesso, auditoria — e de deixar tudo coberto por testes.",
     "Formado em Desenvolvimento Web e cursando **Sistemas de Informação na UNIFACS**.",
   ],
   en: [
-    "I'm a **back-end** developer based in Salvador, Brazil, and since June 2026 a developer at **QCA — Queiroz Cavalcanti Advocacia**. I started in 2021 with front-end, moved through React, and today I work mainly with **Node.js/Express** and **C#/.NET** on relational databases.",
+    "I'm a **back-end** developer based in Salvador, Brazil, and since July 2026 a software development intern at **QCA — Queiroz Cavalcanti Advocacia**. I started in 2021 with front-end, moved through React, and today I work mainly with **Node.js/Express** and **C#/.NET** on relational databases.",
     "I enjoy systems with real business rules — payroll calculation, access control, auditing — and keeping them covered by tests.",
     "Web Development graduate, studying **Information Systems at UNIFACS**.",
   ],
@@ -137,7 +137,7 @@ export const ARCHIVE = [
 ];
 
 export const ACHIEVEMENTS = [
-  { art: "briefcase", pt: ["Marco profissional · jun 2026", "Dev na QCA"], en: ["Career milestone · Jun 2026", "Dev at QCA"] },
+  { art: "briefcase", pt: ["Marco profissional · jul 2026", "Estágio na QCA"], en: ["Career milestone · Jul 2026", "Intern at QCA"] },
   { art: "blocks", pt: ["Pesquisa", "Iniciação Científica em Blockchain"], en: ["Research", "Undergraduate research in Blockchain"] },
   { art: "flag", pt: ["Comunidade", "Tech Lead · Club AWS SBG UNIFACS"], en: ["Community", "Tech Lead · Club AWS SBG UNIFACS"] },
   { art: "book", pt: ["Monitoria", "Letramento Digital"], en: ["Teaching assistant", "Digital Literacy"] },

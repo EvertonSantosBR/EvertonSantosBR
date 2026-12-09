@@ -24,7 +24,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/m/character.svg"/><img src="./assets/en/character.svg" width="100%" alt="One character, three modes."/></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/en/m/dialog.svg"/><img src="./assets/en/dialog.svg" width="100%" alt="About me: I'm a back-end developer based in Salvador, Brazil, and since June 2026 a developer at QCA — Queiroz Cavalcanti Advocacia. I started in 2021 with front-end, moved through React, and today I work mainly with Node.js/Express and C#/.NET on relational databases. I enjoy systems with real business rules — payroll calculation, access control, auditing — and keeping them covered by tests. Web Development graduate, studying Information Systems at UNIFACS."/></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/en/m/dialog.svg"/><img src="./assets/en/dialog.svg" width="100%" alt="About me: I'm a back-end developer based in Salvador, Brazil, and since July 2026 a software development intern at QCA — Queiroz Cavalcanti Advocacia. I started in 2021 with front-end, moved through React, and today I work mainly with Node.js/Express and C#/.NET on relational databases. I enjoy systems with real business rules — payroll calculation, access control, auditing — and keeping them covered by tests. Web Development graduate, studying Information Systems at UNIFACS."/></picture>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/m/skills.svg"/><img src="./assets/en/skills.svg" width="100%" alt="Class skills"/></picture>
 
